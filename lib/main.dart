@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'state/session_state.dart';
-import 'screens/upload_photo_screen.dart';
+import 'screens/shopkeeper_home_screen.dart';
 import 'services/api_client.dart';
 import 'config/api_config.dart';
 
@@ -22,7 +22,8 @@ class MyApp extends StatelessWidget {
           colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
           useMaterial3: true,
         ),
-        home: const UploadPhotoScreen(),
+        home: const ShopkeeperHomeScreen(),
+        debugShowCheckedModeBanner: false,
       ),
     );
   }

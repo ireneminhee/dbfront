@@ -10,11 +10,11 @@
 		</data>
 		<key>flutter_assets/AssetManifest.bin</key>
 		<data>
-		q/zYu7lBenDb/7Lszg8pqCzCFts=
+		qxWMoG3hzVbHoL3Jzz1ETNUcHP0=
 		</data>
 		<key>flutter_assets/AssetManifest.json</key>
 		<data>
-		Ga/AX/Jmrh9Qg1tTkimdf9VSN0g=
+		lGwiSDAgjo/W0O6OT1qwQbOLtVE=
 		</data>
 		<key>flutter_assets/FontManifest.json</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>flutter_assets/NOTICES.Z</key>
 		<data>
-		FoikjVAYJ0hLW7GC1tXikK6S1Tc=
+		m5GdfVrHe6mk+LdUR9oRFMkWn9Y=
 		</data>
 		<key>flutter_assets/NativeAssetsManifest.json</key>
 		<data>
@@ -38,7 +38,39 @@
 		</data>
 		<key>flutter_assets/kernel_blob.bin</key>
 		<data>
-		39GMtSQBclQs71oP78fTZd1J160=
+		cdh1i9x2kEZBM6YhSpWnqLKqjLU=
+		</data>
+		<key>flutter_assets/lib/assets/icons/alarm_frame.svg</key>
+		<data>
+		VM/rJHiKBTXY1N390olQ7z/OiSg=
+		</data>
+		<key>flutter_assets/lib/assets/icons/chat.svg</key>
+		<data>
+		mtBbTLOUBawZXiJ5k8Wgmt+YitI=
+		</data>
+		<key>flutter_assets/lib/assets/icons/home.svg</key>
+		<data>
+		t13zYPIlSVjMM6XBOYmQ7Wv6C0M=
+		</data>
+		<key>flutter_assets/lib/assets/icons/mypage.svg</key>
+		<data>
+		tmJrGCy3Xd2Gqh9YH8P/WYK8Uxc=
+		</data>
+		<key>flutter_assets/lib/assets/icons/plus.svg</key>
+		<data>
+		Zf9AQWe38teqIY7IFSjs9BL0CeE=
+		</data>
+		<key>flutter_assets/lib/assets/icons/register.svg</key>
+		<data>
+		PpiV9+Oc60p2oLd1uVmxgfzN9p0=
+		</data>
+		<key>flutter_assets/lib/assets/icons/won.svg</key>
+		<data>
+		UJ/0lrvKutGqn6h7ZIsv2LV0Km4=
+		</data>
+		<key>flutter_assets/lib/assets/img/watermelon.jpg</key>
+		<data>
+		83+FvuHD1IVof5T+fx/kdCR8YKw=
 		</data>
 		<key>flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
 		<data>
@@ -67,14 +99,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5aEXQHY940X8LY1UsRH6mRbo1zWF2OMatBNv1F0KAfA=
+			L3nSA8GRNe1g7LCe92mXWeYqFN02Pg9UTT4iDyVi3CA=
 			</data>
 		</dict>
 		<key>flutter_assets/AssetManifest.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HDSMjCM4AXDoEfMa21uifHUs+pmCaRUULIiKr2cVgAY=
+			H0OWpqJ9fv15A+MkFQpQPHqVlds4MfKo0TFDyPPC0fE=
 			</data>
 		</dict>
 		<key>flutter_assets/FontManifest.json</key>
@@ -88,7 +120,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+BRomUw+477mjidz4zIXhbAMpBpE1Krhkgo6PjBLl5Y=
+			CUftOiX892P6ez2M0bS3yh2L23kCMeuVWpuH1lrPVWw=
 			</data>
 		</dict>
 		<key>flutter_assets/NativeAssetsManifest.json</key>
@@ -116,7 +148,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bggt98bpiOTT/WdNEKpxz0/pqhjIex2Ccoh139AxQfA=
+			D6z82zlfewXcucomgeNNPyX1TFdqHsk8uxXU4Sv1eEE=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/alarm_frame.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			BVdf6HukhMJI+tnIrNCYsPeavoiBfXAqZYF0mbSF3Ec=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/chat.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MwiIMrSFLeHVoQTUVUO3rZg2dXHHfz6RfL2BvfJhMJo=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/home.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			fnhUIatJbHY9D3RNALEaFftngD5Nwxuws24lRVp0l4o=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/mypage.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EuhZRmOdLw9rtk5foKXuS5kjuLYWNSzXn0cXdToddqM=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/plus.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IBW/uJAUMPhM6SDnZUI5eCIwOwA6pY3VQu+v+0/m54U=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/register.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			p7OrhdB9N8EmqGISopNKt3dSt9WUbGYF67dXMMAZIi8=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/icons/won.svg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/7cQznRLnru2IKCP494amV0BRtwilJGiXvpK/SQTJGw=
+			</data>
+		</dict>
+		<key>flutter_assets/lib/assets/img/watermelon.jpg</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gw1JRRO8/6ONJFdkaWTne2KQPyYUF15wc5OVnvZpgfQ=
 			</data>
 		</dict>
 		<key>flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
